@@ -24,7 +24,7 @@
 
 ***
 
-*	Multiple employee positions CANNOT have the same salary (“Determined By” is 1-to-1)
+*	Multiple employee positions cannot have the same salary (“Determined By” is 1-to-1)
 *	“Equal or Greater Amount” relationship is not an ideal name for a relationship since relationships are usually named using action words and the definition of the “Equal or Greater Amount” relationship is extremely unclear. I recommend eliminating this since is does not contribute to understanding employee type in any way.
 *	The Cardinality of the relationship “Hires” cannot be many-to-many since there essentially exists only one employer i.e. Harvard. The cardinality must be one-to-many.
 *	The dynamics of the Employee Position, Employee, and Employer Entity Classes around the Salary Entity Class are extremely unclear with multiple relationships like “Holds”, “Earns” and “Pays”. There are no overlapping key constraints anywhere. I recommend restructuring the dynamics by combining some of these relationships and simplifying the graph.
